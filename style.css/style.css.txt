@@ -1,0 +1,86 @@
+<style>
+    /* Paleta y base */
+    :root{
+      --gold:#d4af37;
+      --gold-1:#c9a449; --gold-2:#f5d36b; --gold-3:#b8892e; --gold-4:#8a6a2a;
+      --bg:#000; --bg-1:#1a1a1a; --bg-2:#2c2c2c; --text:#f0f0f0;
+    }
+    html,body{scroll-behavior:smooth;}
+    body { font-family:'Segoe UI', Tahoma, sans-serif; background:var(--bg); color:var(--text); margin:0; }
+
+    h1,h2,h3 { color:var(--gold); margin-bottom:12px; }
+    p { line-height:1.6; margin-bottom:12px; }
+
+    /* Header con logo */
+    header {
+      background: radial-gradient(800px 380px at 70% 0%, #111 0%, var(--bg-1) 60%, #0b0b0e 100%);
+      padding: 18px 20px; display:flex; align-items:center; justify-content:space-between;
+      position: sticky; top:0; z-index: 50; border-bottom: 1px solid #222;
+    }
+    .brand-wrap { display:flex; align-items:center; gap:12px; }
+    .brand-title { font-size: clamp(20px, 3.4vw, 28px); color:#fff; margin:0; text-shadow:0 8px 24px rgba(0,0,0,.6); }
+    .logo-svg { width:42px; height:42px; display:block; }
+
+    /* NAV */
+    nav { text-align:center; }
+    nav ul { list-style:none; margin:0; padding:0; display:flex; justify-content:center; gap:18px; flex-wrap:wrap; }
+    nav a { color:var(--gold); text-decoration:none; font-weight:600; padding:8px 10px; border-radius:8px; }
+    nav a:hover, nav a.active { color:#fff; background:#232323; }
+
+    /* HERO */
+    .hero-video { background:var(--bg-1); padding:40px 20px; text-align:center; }
+    .brand { font-size:clamp(36px,6vw,72px); color:#fff; text-shadow:0 8px 24px rgba(0,0,0,.6); margin-bottom:10px; }
+    .hero-subtitle { font-size:clamp(16px,2.2vw,22px); color:#eaeaea; margin-bottom:20px; }
+    .btn-hero { background:var(--gold); color:#000; font-weight:600; padding:12px 22px; border-radius:6px; text-decoration:none; display:inline-block; }
+    .btn-hero:hover { background:#c7a133; }
+    .hero-video video { width:80%; border-radius:8px; margin:20px auto; display:block; box-shadow:0 0 24px rgba(212,175,55,.22); }
+
+    /* Secciones */
+    section { background:var(--bg-1); margin:20px; padding:20px; border-radius:8px; box-shadow:0 0 10px rgba(212,175,55,.3); }
+    .section-intro { display:grid; gap:14px; }
+    .badge { display:inline-block; background:#222; color:#ddd; border:1px solid #333; padding:6px 10px; border-radius:20px; font-size:12px; }
+
+    /* Tabla productos */
+    .tabla-productos { width:100%; border-collapse:collapse; }
+    .tabla-productos th,.tabla-productos td { border:1px solid #555; padding:10px; }
+    .tabla-productos th { background:#222; color:#e8e8e8; }
+    .tabla-productos tr:hover td { background:#111; }
+
+    /* Cards de renta */
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+    .card { background:#121212; border:1px solid #333; border-radius:10px; padding:14px; }
+    .card h3 { margin:0 0 8px; }
+    .card p { margin:0 0 8px; }
+    .card .price { color:#93e69c; font-weight:700; }
+
+    /* Galería */
+    .galeria { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; }
+    .galeria img { width:100%; border-radius:8px; box-shadow:0 0 10px rgba(212,175,55,.4); transition:.3s; object-fit:cover; aspect-ratio: 4/3; }
+    .galeria img:hover { transform:scale(1.05); }
+
+    /* Videos explicativos */
+    .video-block { display:grid; gap:10px; }
+    .video-block .meta { color:#ccc; font-size:14px; }
+    .video-block video, .video-block iframe { width:100%; height:360px; border:none; border-radius:8px; box-shadow:0 0 18px rgba(212,175,55,.22); }
+
+    /* Formulario */
+    form label { display:block; margin-top:10px; font-weight:600; }
+    form input, form select, form textarea { width:100%; padding:10px; margin-top:6px; background:#000; color:#fff; border:1px solid #555; border-radius:6px; }
+    form textarea { min-height:120px; resize:vertical; }
+    button { background:var(--gold); color:#000; padding:12px 20px; border:none; border-radius:6px; cursor:pointer; font-weight:700; margin-top:12px; }
+    button:hover { background:#c7a133; }
+    #mensaje-confirmacion { margin-top:10px; color:#2ecc71; font-weight:700; display:none; }
+
+    /* Mapa / iframe */
+    iframe { width:100%; height:320px; border:none; border-radius:8px; margin-top:12px; }
+
+    /* Footer */
+    footer { background:var(--bg-2); text-align:center; padding:24px; margin-top:20px; border-top:1px solid #222; }
+    footer p { color:#ccc; margin:8px 0; font-size:14px; }
+    .footer-small { font-size:12px; color:#a8a8a8; }
+
+    /* Responsive */
+    @media (max-width:640px){
+      .hero-video video { width:92%; }
+    }
+  </style>
